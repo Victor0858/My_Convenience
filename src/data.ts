@@ -14,7 +14,7 @@ export const products: Product[] = [
     name: '宵夜補貨包',
     description: '半夜肚子餓的最佳良伴，精選多款熱門零食與泡麵，滿足你的口腹之慾。',
     price: 399,
-    imageUrl: 'https://images.unsplash.com/photo-1599598425947-3300262b33e2?auto=format&fit=crop&q=80&w=800',
+    imageUrl: 'https://images.unsplash.com/photo-1582401656496-9d75f95f9018?auto=format&fit=crop&q=80&w=800',
     features: ['熱銷泡麵', '休閒零食', '解渴飲品', '追劇必備'],
   },
   {
